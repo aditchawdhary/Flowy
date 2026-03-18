@@ -4,9 +4,9 @@ services:
   postgres:
     image: postgres:16-alpine
     environment:
-      POSTGRES_USER: n8n
-      POSTGRES_PASSWORD: n8n
-      POSTGRES_DB: n8n
+      POSTGRES_USER: Flowy
+      POSTGRES_PASSWORD: Flowy
+      POSTGRES_DB: Flowy
     ports:
       - '5432:5432'
     volumes:
@@ -22,7 +22,7 @@ services:
     ports:
       - '4000:4000'
     environment:
-      DATABASE_URL: postgresql://n8n:n8n@postgres:5432/n8n
+      DATABASE_URL: postgresql://Flowy:Flowy@postgres:5432/Flowy
       REDIS_URL: redis://redis:6379
       PORT: 4000
     depends_on:
@@ -33,7 +33,7 @@ services:
     build: ./backend
     command: node dist/worker.js
     environment:
-      DATABASE_URL: postgresql://n8n:n8n@postgres:5432/n8n
+      DATABASE_URL: postgresql://Flowy:Flowy@postgres:5432/Flowy
       REDIS_URL: redis://redis:6379
     depends_on:
       - postgres

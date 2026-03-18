@@ -15,7 +15,7 @@ export default function Sidebar({ workflows, activeId, onSelect, onCreate, onDel
       <div className="px-4 py-4 border-b border-white/10">
         <div className="flex items-center gap-2 mb-4">
           <span className="text-2xl font-bold text-accent">⚡</span>
-          <span className="text-lg font-bold">n8n clone</span>
+          <span className="text-lg font-bold">Flowy</span>
         </div>
         <button
           onClick={onCreate}
